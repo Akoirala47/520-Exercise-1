@@ -1,0 +1,10 @@
+[
+  {
+    "problem_id": "two_sum",
+    "model": "chatgpt5_debug",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/chatgpt5_debug/two_sum/sample_1.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 0.00013303756713867188
+  }
+]

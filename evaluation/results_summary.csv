@@ -1,0 +1,11 @@
+problem_id,model,k,pass_at_k,num_samples,num_pass
+reverse_string,gemini,3,1,3,3
+is_palindrome,gemini,3,1,3,3
+factorial,gemini,3,0,3,0
+fibonacci,gemini,3,0,3,0
+two_sum,gemini,3,1,3,3
+is_anagram,gemini,3,0,3,0
+count_vowels,gemini,3,1,3,3
+gcd,gemini,3,1,3,3
+flatten_list,gemini,3,1,3,3
+unique_paths,gemini,3,0,3,0

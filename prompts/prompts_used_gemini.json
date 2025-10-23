@@ -1,0 +1,42 @@
+{
+  "reverse_string": {
+    "system": "You are a precise Python coding assistant. You must output ONLY a Python function implementation matching the provided signature. Do not include tests or explanations.",
+    "user": "Problem: Reverse a String\n\nDescription: Write a function reverse_string(s: str) -> str that returns the reverse of the input string.\n\nSignature: def reverse_string(s: str) -> str:\n\nConstraints: Write clean, efficient, and correct code. Handle edge cases. Output only code."
+  },
+  "is_palindrome": {
+    "system": "You are a precise Python coding assistant. You must output ONLY a Python function implementation matching the provided signature. Do not include tests or explanations.",
+    "user": "Problem: Valid Palindrome\n\nDescription: Return True if s is a palindrome considering only alphanumeric characters and ignoring case.\n\nSignature: def is_palindrome(s: str) -> bool:\n\nConstraints: Write clean, efficient, and correct code. Handle edge cases. Output only code."
+  },
+  "factorial": {
+    "system": "You are a precise Python coding assistant. You must output ONLY a Python function implementation matching the provided signature. Do not include tests or explanations.",
+    "user": "Problem: Factorial\n\nDescription: Compute n! for n >= 0 as an integer.\n\nSignature: def factorial(n: int) -> int:\n\nConstraints: Write clean, efficient, and correct code. Handle edge cases. Output only code."
+  },
+  "fibonacci": {
+    "system": "You are a precise Python coding assistant. You must output ONLY a Python function implementation matching the provided signature. Do not include tests or explanations.",
+    "user": "Problem: Nth Fibonacci\n\nDescription: Return the nth Fibonacci number (0-indexed), with fib(0)=0, fib(1)=1.\n\nSignature: def fibonacci(n: int) -> int:\n\nConstraints: Write clean, efficient, and correct code. Handle edge cases. Output only code."
+  },
+  "two_sum": {
+    "system": "You are a precise Python coding assistant. You must output ONLY a Python function implementation matching the provided signature. Do not include tests or explanations.",
+    "user": "Problem: Two Sum Indices\n\nDescription: Given nums and target, return a tuple of indices (i, j) such that nums[i]+nums[j]==target and i<j. If multiple, return the first in lexicographic order.\n\nSignature: def two_sum(nums: list[int], target: int) -> tuple[int, int]:\n\nConstraints: Write clean, efficient, and correct code. Handle edge cases. Output only code."
+  },
+  "is_anagram": {
+    "system": "You are a precise Python coding assistant. You must output ONLY a Python function implementation matching the provided signature. Do not include tests or explanations.",
+    "user": "Problem: Valid Anagram\n\nDescription: Return True if two strings are anagrams (case-insensitive, ignoring spaces and punctuation).\n\nSignature: def is_anagram(a: str, b: str) -> bool:\n\nConstraints: Write clean, efficient, and correct code. Handle edge cases. Output only code."
+  },
+  "count_vowels": {
+    "system": "You are a precise Python coding assistant. You must output ONLY a Python function implementation matching the provided signature. Do not include tests or explanations.",
+    "user": "Problem: Count Vowels\n\nDescription: Count the number of vowels (aeiou) in the string, case-insensitive.\n\nSignature: def count_vowels(s: str) -> int:\n\nConstraints: Write clean, efficient, and correct code. Handle edge cases. Output only code."
+  },
+  "gcd": {
+    "system": "You are a precise Python coding assistant. You must output ONLY a Python function implementation matching the provided signature. Do not include tests or explanations.",
+    "user": "Problem: Greatest Common Divisor\n\nDescription: Compute the greatest common divisor of two integers using the Euclidean algorithm.\n\nSignature: def gcd(a: int, b: int) -> int:\n\nConstraints: Write clean, efficient, and correct code. Handle edge cases. Output only code."
+  },
+  "flatten_list": {
+    "system": "You are a precise Python coding assistant. You must output ONLY a Python function implementation matching the provided signature. Do not include tests or explanations.",
+    "user": "Problem: Flatten Nested List (one level)\n\nDescription: Flatten a list that may contain nested lists (one level deep) into a single list of elements.\n\nSignature: def flatten_list(lst: list) -> list:\n\nConstraints: Write clean, efficient, and correct code. Handle edge cases. Output only code."
+  },
+  "unique_paths": {
+    "system": "You are a precise Python coding assistant. You must output ONLY a Python function implementation matching the provided signature. Do not include tests or explanations.",
+    "user": "Problem: Unique Paths in Grid\n\nDescription: Given m and n, return the number of unique paths from top-left to bottom-right of an m x n grid, moving only right or down.\n\nSignature: def unique_paths(m: int, n: int) -> int:\n\nConstraints: Write clean, efficient, and correct code. Handle edge cases. Output only code."
+  }
+}

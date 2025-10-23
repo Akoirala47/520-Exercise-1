@@ -1,0 +1,242 @@
+[
+  {
+    "problem_id": "reverse_string",
+    "model": "chatgpt5",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/chatgpt5/reverse_string/sample_1.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 6.508827209472656e-05
+  },
+  {
+    "problem_id": "reverse_string",
+    "model": "chatgpt5",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/chatgpt5/reverse_string/sample_2.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 6.29425048828125e-05
+  },
+  {
+    "problem_id": "reverse_string",
+    "model": "chatgpt5",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/chatgpt5/reverse_string/sample_3.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 8.893013000488281e-05
+  },
+  {
+    "problem_id": "is_palindrome",
+    "model": "chatgpt5",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/chatgpt5/is_palindrome/sample_1.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 8.20159912109375e-05
+  },
+  {
+    "problem_id": "is_palindrome",
+    "model": "chatgpt5",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/chatgpt5/is_palindrome/sample_2.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 0.00011539459228515625
+  },
+  {
+    "problem_id": "is_palindrome",
+    "model": "chatgpt5",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/chatgpt5/is_palindrome/sample_3.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 0.00014901161193847656
+  },
+  {
+    "problem_id": "factorial",
+    "model": "chatgpt5",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/chatgpt5/factorial/sample_1.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 0.045710086822509766
+  },
+  {
+    "problem_id": "factorial",
+    "model": "chatgpt5",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/chatgpt5/factorial/sample_2.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 8.702278137207031e-05
+  },
+  {
+    "problem_id": "factorial",
+    "model": "chatgpt5",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/chatgpt5/factorial/sample_3.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 7.605552673339844e-05
+  },
+  {
+    "problem_id": "fibonacci",
+    "model": "chatgpt5",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/chatgpt5/fibonacci/sample_1.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 8.487701416015625e-05
+  },
+  {
+    "problem_id": "fibonacci",
+    "model": "chatgpt5",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/chatgpt5/fibonacci/sample_2.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 7.915496826171875e-05
+  },
+  {
+    "problem_id": "fibonacci",
+    "model": "chatgpt5",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/chatgpt5/fibonacci/sample_3.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 7.987022399902344e-05
+  },
+  {
+    "problem_id": "two_sum",
+    "model": "chatgpt5",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/chatgpt5/two_sum/sample_1.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 0.0001537799835205078
+  },
+  {
+    "problem_id": "two_sum",
+    "model": "chatgpt5",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/chatgpt5/two_sum/sample_2.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 0.00010967254638671875
+  },
+  {
+    "problem_id": "two_sum",
+    "model": "chatgpt5",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/chatgpt5/two_sum/sample_3.py",
+    "passed": false,
+    "error": "",
+    "duration_s": 6.604194641113281e-05
+  },
+  {
+    "problem_id": "is_anagram",
+    "model": "chatgpt5",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/chatgpt5/is_anagram/sample_1.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 0.00013518333435058594
+  },
+  {
+    "problem_id": "is_anagram",
+    "model": "chatgpt5",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/chatgpt5/is_anagram/sample_2.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 0.00015282630920410156
+  },
+  {
+    "problem_id": "is_anagram",
+    "model": "chatgpt5",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/chatgpt5/is_anagram/sample_3.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 7.009506225585938e-05
+  },
+  {
+    "problem_id": "count_vowels",
+    "model": "chatgpt5",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/chatgpt5/count_vowels/sample_1.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 6.699562072753906e-05
+  },
+  {
+    "problem_id": "count_vowels",
+    "model": "chatgpt5",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/chatgpt5/count_vowels/sample_2.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 5.3882598876953125e-05
+  },
+  {
+    "problem_id": "count_vowels",
+    "model": "chatgpt5",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/chatgpt5/count_vowels/sample_3.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 5.91278076171875e-05
+  },
+  {
+    "problem_id": "gcd",
+    "model": "chatgpt5",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/chatgpt5/gcd/sample_1.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 6.771087646484375e-05
+  },
+  {
+    "problem_id": "gcd",
+    "model": "chatgpt5",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/chatgpt5/gcd/sample_2.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 5.507469177246094e-05
+  },
+  {
+    "problem_id": "gcd",
+    "model": "chatgpt5",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/chatgpt5/gcd/sample_3.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 4.982948303222656e-05
+  },
+  {
+    "problem_id": "flatten_list",
+    "model": "chatgpt5",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/chatgpt5/flatten_list/sample_1.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 0.000141143798828125
+  },
+  {
+    "problem_id": "flatten_list",
+    "model": "chatgpt5",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/chatgpt5/flatten_list/sample_2.py",
+    "passed": false,
+    "error": "",
+    "duration_s": 0.0001251697540283203
+  },
+  {
+    "problem_id": "flatten_list",
+    "model": "chatgpt5",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/chatgpt5/flatten_list/sample_3.py",
+    "passed": false,
+    "error": "",
+    "duration_s": 3.0994415283203125e-05
+  },
+  {
+    "problem_id": "unique_paths",
+    "model": "chatgpt5",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/chatgpt5/unique_paths/sample_1.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 0.0001270771026611328
+  },
+  {
+    "problem_id": "unique_paths",
+    "model": "chatgpt5",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/chatgpt5/unique_paths/sample_2.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 7.104873657226562e-05
+  },
+  {
+    "problem_id": "unique_paths",
+    "model": "chatgpt5",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/chatgpt5/unique_paths/sample_3.py",
+    "passed": false,
+    "error": "",
+    "duration_s": 3.2901763916015625e-05
+  }
+]

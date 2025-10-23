@@ -1,0 +1,18 @@
+[
+  {
+    "problem_id": "factorial",
+    "model": "gemini_debug",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/gemini_debug/factorial/sample_1.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 0.04559516906738281
+  },
+  {
+    "problem_id": "unique_paths",
+    "model": "gemini_debug",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/gemini_debug/unique_paths/sample_1.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 9.799003601074219e-05
+  }
+]

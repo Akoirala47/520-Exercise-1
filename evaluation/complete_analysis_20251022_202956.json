@@ -1,0 +1,242 @@
+[
+  {
+    "problem_id": "reverse_string",
+    "model": "gemini",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/gemini/reverse_string/sample_1.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 5.817413330078125e-05
+  },
+  {
+    "problem_id": "reverse_string",
+    "model": "gemini",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/gemini/reverse_string/sample_2.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 4.601478576660156e-05
+  },
+  {
+    "problem_id": "reverse_string",
+    "model": "gemini",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/gemini/reverse_string/sample_3.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 0.00010585784912109375
+  },
+  {
+    "problem_id": "is_palindrome",
+    "model": "gemini",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/gemini/is_palindrome/sample_1.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 0.0001430511474609375
+  },
+  {
+    "problem_id": "is_palindrome",
+    "model": "gemini",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/gemini/is_palindrome/sample_2.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 0.00010395050048828125
+  },
+  {
+    "problem_id": "is_palindrome",
+    "model": "gemini",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/gemini/is_palindrome/sample_3.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 8.916854858398438e-05
+  },
+  {
+    "problem_id": "factorial",
+    "model": "gemini",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/gemini/factorial/sample_1.py",
+    "passed": false,
+    "error": "DID NOT RAISE <class 'ValueError'>",
+    "duration_s": 0.039724111557006836
+  },
+  {
+    "problem_id": "factorial",
+    "model": "gemini",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/gemini/factorial/sample_2.py",
+    "passed": false,
+    "error": "DID NOT RAISE <class 'ValueError'>",
+    "duration_s": 0.000102996826171875
+  },
+  {
+    "problem_id": "factorial",
+    "model": "gemini",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/gemini/factorial/sample_3.py",
+    "passed": false,
+    "error": "DID NOT RAISE <class 'ValueError'>",
+    "duration_s": 7.081031799316406e-05
+  },
+  {
+    "problem_id": "fibonacci",
+    "model": "gemini",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/gemini/fibonacci/sample_1.py",
+    "passed": false,
+    "error": "DID NOT RAISE <class 'ValueError'>",
+    "duration_s": 8.606910705566406e-05
+  },
+  {
+    "problem_id": "fibonacci",
+    "model": "gemini",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/gemini/fibonacci/sample_2.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 8.893013000488281e-05
+  },
+  {
+    "problem_id": "fibonacci",
+    "model": "gemini",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/gemini/fibonacci/sample_3.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 7.581710815429688e-05
+  },
+  {
+    "problem_id": "two_sum",
+    "model": "gemini",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/gemini/two_sum/sample_1.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 0.00010585784912109375
+  },
+  {
+    "problem_id": "two_sum",
+    "model": "gemini",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/gemini/two_sum/sample_2.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 9.894371032714844e-05
+  },
+  {
+    "problem_id": "two_sum",
+    "model": "gemini",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/gemini/two_sum/sample_3.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 8.797645568847656e-05
+  },
+  {
+    "problem_id": "is_anagram",
+    "model": "gemini",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/gemini/is_anagram/sample_1.py",
+    "passed": false,
+    "error": "Code execution error: expected an indented block (<string>, line 3)",
+    "duration_s": 3.0994415283203125e-05
+  },
+  {
+    "problem_id": "is_anagram",
+    "model": "gemini",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/gemini/is_anagram/sample_2.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 0.00015401840209960938
+  },
+  {
+    "problem_id": "is_anagram",
+    "model": "gemini",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/gemini/is_anagram/sample_3.py",
+    "passed": false,
+    "error": "Code execution error: expected an indented block (<string>, line 3)",
+    "duration_s": 1.5974044799804688e-05
+  },
+  {
+    "problem_id": "count_vowels",
+    "model": "gemini",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/gemini/count_vowels/sample_1.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 6.890296936035156e-05
+  },
+  {
+    "problem_id": "count_vowels",
+    "model": "gemini",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/gemini/count_vowels/sample_2.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 5.984306335449219e-05
+  },
+  {
+    "problem_id": "count_vowels",
+    "model": "gemini",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/gemini/count_vowels/sample_3.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 5.2928924560546875e-05
+  },
+  {
+    "problem_id": "gcd",
+    "model": "gemini",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/gemini/gcd/sample_1.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 6.222724914550781e-05
+  },
+  {
+    "problem_id": "gcd",
+    "model": "gemini",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/gemini/gcd/sample_2.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 5.817413330078125e-05
+  },
+  {
+    "problem_id": "gcd",
+    "model": "gemini",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/gemini/gcd/sample_3.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 5.412101745605469e-05
+  },
+  {
+    "problem_id": "flatten_list",
+    "model": "gemini",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/gemini/flatten_list/sample_1.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 9.202957153320312e-05
+  },
+  {
+    "problem_id": "flatten_list",
+    "model": "gemini",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/gemini/flatten_list/sample_2.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 8.416175842285156e-05
+  },
+  {
+    "problem_id": "flatten_list",
+    "model": "gemini",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/gemini/flatten_list/sample_3.py",
+    "passed": true,
+    "error": null,
+    "duration_s": 7.987022399902344e-05
+  },
+  {
+    "problem_id": "unique_paths",
+    "model": "gemini",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/gemini/unique_paths/sample_1.py",
+    "passed": false,
+    "error": "DID NOT RAISE <class 'ValueError'>",
+    "duration_s": 9.489059448242188e-05
+  },
+  {
+    "problem_id": "unique_paths",
+    "model": "gemini",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/gemini/unique_paths/sample_2.py",
+    "passed": false,
+    "error": "DID NOT RAISE <class 'ValueError'>",
+    "duration_s": 8.511543273925781e-05
+  },
+  {
+    "problem_id": "unique_paths",
+    "model": "gemini",
+    "sample_path": "/Users/aayush/Desktop/School/Fall 2025/520/generated_code/gemini/unique_paths/sample_3.py",
+    "passed": false,
+    "error": "DID NOT RAISE <class 'ValueError'>",
+    "duration_s": 7.43865966796875e-05
+  }
+]

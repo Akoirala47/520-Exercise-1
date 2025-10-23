@@ -1,0 +1,14 @@
+{
+  "two_sum": {
+    "before": "cot + baseline spec",
+    "after": "Focus: return indices (i<j), lexicographically first, dictionary-based O(n) solution."
+  },
+  "factorial": {
+    "before": "generic",
+    "after": "Must raise ValueError for n<0, iterative preferred."
+  },
+  "unique_paths": {
+    "before": "generic",
+    "after": "Validate m,n>0 and use combinatorics comb(m+n-2,m-1)."
+  }
+}

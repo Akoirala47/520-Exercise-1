@@ -1,0 +1,197 @@
+<html><head><meta charset='utf-8'>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Helvetica Neue', Arial, sans-serif; line-height: 1.5; max-width: 900px; margin: 40px auto; padding: 0 16px; }
+  h1, h2, h3 { margin-top: 1.6em; }
+  table { border-collapse: collapse; width: 100%; margin: 1em 0; }
+  th, td { border: 1px solid #ddd; padding: 8px; }
+  code, pre { background: #f6f8fa; }
+  pre { padding: 12px; overflow: auto; }
+</style>
+</head><body><h1>Code Generation Assignment Report</h1>
+<h2>Methodology</h2>
+<ul>
+<li>We authored 10 Python problems with comprehensive tests (happy paths + edge cases) in <code>problems/problems.json</code>.</li>
+<li>For each problem, we generated up to k=3 candidates per model. A problem counts as pass@k if any candidate passes all tests.</li>
+<li>Models: (1) ChatGPT-5 simulated (predefined candidates in <code>generate_chatgpt5_responses.py</code>), (2) Gemini via API with dynamic model discovery.</li>
+<li>Evaluation harness executes candidate code in a sandboxed namespace and runs string-defined tests; results are saved in <code>evaluation/complete_analysis_*.json</code>.</li>
+<li>Prompting strategies used: Chain-of-Thought (primary) and Self-Debug hints. Prompts are saved in <code>prompts/</code>.</li>
+</ul>
+<h2>Results (pass@k by problem and model)</h2>
+<p>| problem_id     | chatgpt5   |   chatgpt5_debug | gemini   |   gemini_debug |
+|:---------------|:-----------|-----------------:|:---------|---------------:|
+| count_vowels   | True       |                0 | True     |              0 |
+| factorial      | True       |                0 | False    |           True |
+| fibonacci      | True       |                0 | True     |              0 |
+| flatten_list   | True       |                0 | True     |              0 |
+| gcd            | True       |                0 | True     |              0 |
+| is_anagram     | True       |                0 | True     |              0 |
+| is_palindrome  | True       |                0 | True     |              0 |
+| reverse_string | True       |                0 | True     |              0 |
+| two_sum        | True       |             True | True     |              0 |
+| unique_paths   | True       |                0 | False    |           True |</p>
+<h3>Aggregate pass@k</h3>
+<ul>
+<li>chatgpt5: 1.00</li>
+<li>chatgpt5_debug: 1.00</li>
+<li>gemini_debug: 1.00</li>
+<li>gemini: 0.80</li>
+</ul>
+<h3>Notable failures</h3>
+<ul>
+<li>chatgpt5 fails: None</li>
+<li>chatgpt5_debug fails: None</li>
+<li>gemini fails: factorial, unique_paths</li>
+<li>gemini_debug fails: None</li>
+</ul>
+<h2>Prompting Strategies</h2>
+<ul>
+<li>
+<p>Chain-of-Thought (concise) to encourage stepwise reasoning; output restricted to function code.</p>
+</li>
+<li>
+<p>Self-Debug hint emphasizing edge cases and correctness.</p>
+</li>
+<li>
+<p>Both prompts enforced 'code-only' responses to simplify test execution.</p>
+</li>
+</ul>
+<h2>Debugging &amp; Iterative Improvement</h2>
+<ul>
+<li>
+<p>ChatGPT-5 failure: <code>two_sum</code> initially failed in some samples due to returning values instead of indices. Fix: dictionary-based O(n) solution returning lexicographically minimal (i, j).</p>
+</li>
+<li>
+<p>Gemini failures: <code>factorial</code> (missing ValueError for n&lt;0) and <code>unique_paths</code> (combinatorics vs incorrect formula). Fixes added and validated in <code>*_debug</code> models.</p>
+</li>
+<li>
+<p>Debug prompts focused on clarifying invariants and edge-case handling; see <code>prompts/prompts_debug.json</code>.</p>
+</li>
+</ul>
+<h2>Innovation: Simple Hybrid Union</h2>
+<ul>
+<li>Strategy: Mark a problem as solved if either model passes (union). Rationale: complementary strengths across families.</li>
+<li>Outcome: Hybrid union achieved pass on all 10 problems in this setup.</li>
+</ul>
+<h2>Prompts Used</h2>
+<h3>ChatGPT-5</h3>
+<pre><code class="language-json">{
+  &quot;reverse_string&quot;: {
+    &quot;strategy_primary&quot;: &quot;cot&quot;,
+    &quot;prompt_cot&quot;: &quot;You are ChatGPT-5, an expert Python developer. Solve the problem by reasoning step-by-step (concise), then output only the final Python function implementation. Do not include tests or extra text.&quot;,
+    &quot;prompt_self_debug&quot;: &quot;You will be given a function signature and requirements. Write a correct, clean implementation. If you spot edge cases, handle them robustly. Output only code.&quot;
+  },
+  &quot;is_palindrome&quot;: {
+    &quot;strategy_primary&quot;: &quot;cot&quot;,
+    &quot;prompt_cot&quot;: &quot;You are ChatGPT-5, an expert Python developer. Solve the problem by reasoning step-by-step (concise), then output only the final Python function implementation. Do not include tests or extra text.&quot;,
+    &quot;prompt_self_debug&quot;: &quot;You will be given a function signature and requirements. Write a correct, clean implementation. If you spot edge cases, handle them robustly. Output only code.&quot;
+  },
+  &quot;factorial&quot;: {
+    &quot;strategy_primary&quot;: &quot;cot&quot;,
+    &quot;prompt_cot&quot;: &quot;You are ChatGPT-5, an expert Python developer. Solve the problem by reasoning step-by-step (concise), then output only the final Python function implementation. Do not include tests or extra text.&quot;,
+    &quot;prompt_self_debug&quot;: &quot;You will be given a function signature and requirements. Write a correct, clean implementation. If you spot edge cases, handle them robustly. Output only code.&quot;
+  },
+  &quot;fibonacci&quot;: {
+    &quot;strategy_primary&quot;: &quot;cot&quot;,
+    &quot;prompt_cot&quot;: &quot;You are ChatGPT-5, an expert Python developer. Solve the problem by reasoning step-by-step (concise), then output only the final Python function implementation. Do not include tests or extra text.&quot;,
+    &quot;prompt_self_debug&quot;: &quot;You will be given a function signature and requirements. Write a correct, clean implementation. If you spot edge cases, handle them robustly. Output only code.&quot;
+  },
+  &quot;two_sum&quot;: {
+    &quot;strategy_primary&quot;: &quot;cot&quot;,
+    &quot;prompt_cot&quot;: &quot;You are ChatGPT-5, an expert Python developer. Solve the problem by reasoning step-by-step (concise), then output only the final Python function implementation. Do not include tests or extra text.&quot;,
+    &quot;prompt_self_debug&quot;: &quot;You will be given a function signature and requirements. Write a correct, clean implementation. If you spot edge cases, handle them robustly. Output only code.&quot;
+  },
+  &quot;is_anagram&quot;: {
+    &quot;strategy_primary&quot;: &quot;cot&quot;,
+    &quot;prompt_cot&quot;: &quot;You are ChatGPT-5, an expert Python developer. Solve the problem by reasoning step-by-step (concise), then output only the final Python function implementation. Do not include tests or extra text.&quot;,
+    &quot;prompt_self_debug&quot;: &quot;You will be given a function signature and requirements. Write a correct, clean implementation. If you spot edge cases, handle them robustly. Output only code.&quot;
+  },
+  &quot;count_vowels&quot;: {
+    &quot;strategy_primary&quot;: &quot;cot&quot;,
+    &quot;prompt_cot&quot;: &quot;You are ChatGPT-5, an expert Python developer. Solve the problem by reasoning step-by-step (concise), then output only the final Python function implementation. Do not include tests or extra text.&quot;,
+    &quot;prompt_self_debug&quot;: &quot;You will be given a function signature and requirements. Write a correct, clean implementation. If you spot edge cases, handle them robustly. Output only code.&quot;
+  },
+  &quot;gcd&quot;: {
+    &quot;strategy_primary&quot;: &quot;cot&quot;,
+    &quot;prompt_cot&quot;: &quot;You are ChatGPT-5, an expert Python developer. Solve the problem by reasoning step-by-step (concise), then output only the final Python function implementation. Do not include tests or extra text.&quot;,
+    &quot;prompt_self_debug&quot;: &quot;You will be given a function signature and requirements. Write a correct, clean implementation. If you spot edge cases, handle them robustly. Output only code.&quot;
+  },
+  &quot;flatten_list&quot;: {
+    &quot;strategy_primary&quot;: &quot;cot&quot;,
+    &quot;prompt_cot&quot;: &quot;You are ChatGPT-5, an expert Python developer. Solve the problem by reasoning step-by-step (concise), then output only the final Python function implementation. Do not include tests or extra text.&quot;,
+    &quot;prompt_self_debug&quot;: &quot;You will be given a function signature and requirements. Write a correct, clean implementation. If you spot edge cases, handle them robustly. Output only code.&quot;
+  },
+  &quot;unique_paths&quot;: {
+    &quot;strategy_primary&quot;: &quot;cot&quot;,
+    &quot;prompt_cot&quot;: &quot;You are ChatGPT-5, an expert Python developer. Solve the problem by reasoning step-by-step (concise), then output only the final Python function implementation. Do not include tests or extra text.&quot;,
+    &quot;prompt_self_debug&quot;: &quot;You will be given a function signature and requirements. Write a correct, clean implementation. If you spot edge cases, handle them robustly. Output only code.&quot;
+  }
+}
+</code></pre>
+<h3>Gemini</h3>
+<pre><code class="language-json">{
+  &quot;reverse_string&quot;: {
+    &quot;system&quot;: &quot;You are a precise Python coding assistant. You must output ONLY a Python function implementation matching the provided signature. Do not include tests or explanations.&quot;,
+    &quot;user&quot;: &quot;Problem: Reverse a String\n\nDescription: Write a function reverse_string(s: str) -&gt; str that returns the reverse of the input string.\n\nSignature: def reverse_string(s: str) -&gt; str:\n\nConstraints: Write clean, efficient, and correct code. Handle edge cases. Output only code.&quot;
+  },
+  &quot;is_palindrome&quot;: {
+    &quot;system&quot;: &quot;You are a precise Python coding assistant. You must output ONLY a Python function implementation matching the provided signature. Do not include tests or explanations.&quot;,
+    &quot;user&quot;: &quot;Problem: Valid Palindrome\n\nDescription: Return True if s is a palindrome considering only alphanumeric characters and ignoring case.\n\nSignature: def is_palindrome(s: str) -&gt; bool:\n\nConstraints: Write clean, efficient, and correct code. Handle edge cases. Output only code.&quot;
+  },
+  &quot;factorial&quot;: {
+    &quot;system&quot;: &quot;You are a precise Python coding assistant. You must output ONLY a Python function implementation matching the provided signature. Do not include tests or explanations.&quot;,
+    &quot;user&quot;: &quot;Problem: Factorial\n\nDescription: Compute n! for n &gt;= 0 as an integer.\n\nSignature: def factorial(n: int) -&gt; int:\n\nConstraints: Write clean, efficient, and correct code. Handle edge cases. Output only code.&quot;
+  },
+  &quot;fibonacci&quot;: {
+    &quot;system&quot;: &quot;You are a precise Python coding assistant. You must output ONLY a Python function implementation matching the provided signature. Do not include tests or explanations.&quot;,
+    &quot;user&quot;: &quot;Problem: Nth Fibonacci\n\nDescription: Return the nth Fibonacci number (0-indexed), with fib(0)=0, fib(1)=1.\n\nSignature: def fibonacci(n: int) -&gt; int:\n\nConstraints: Write clean, efficient, and correct code. Handle edge cases. Output only code.&quot;
+  },
+  &quot;two_sum&quot;: {
+    &quot;system&quot;: &quot;You are a precise Python coding assistant. You must output ONLY a Python function implementation matching the provided signature. Do not include tests or explanations.&quot;,
+    &quot;user&quot;: &quot;Problem: Two Sum Indices\n\nDescription: Given nums and target, return a tuple of indices (i, j) such that nums[i]+nums[j]==target and i&lt;j. If multiple, return the first in lexicographic order.\n\nSignature: def two_sum(nums: list[int], target: int) -&gt; tuple[int, int]:\n\nConstraints: Write clean, efficient, and correct code. Handle edge cases. Output only code.&quot;
+  },
+  &quot;is_anagram&quot;: {
+    &quot;system&quot;: &quot;You are a precise Python coding assistant. You must output ONLY a Python function implementation matching the provided signature. Do not include tests or explanations.&quot;,
+    &quot;user&quot;: &quot;Problem: Valid Anagram\n\nDescription: Return True if two strings are anagrams (case-insensitive, ignoring spaces and punctuation).\n\nSignature: def is_anagram(a: str, b: str) -&gt; bool:\n\nConstraints: Write clean, efficient, and correct code. Handle edge cases. Output only code.&quot;
+  },
+  &quot;count_vowels&quot;: {
+    &quot;system&quot;: &quot;You are a precise Python coding assistant. You must output ONLY a Python function implementation matching the provided signature. Do not include tests or explanations.&quot;,
+    &quot;user&quot;: &quot;Problem: Count Vowels\n\nDescription: Count the number of vowels (aeiou) in the string, case-insensitive.\n\nSignature: def count_vowels(s: str) -&gt; int:\n\nConstraints: Write clean, efficient, and correct code. Handle edge cases. Output only code.&quot;
+  },
+  &quot;gcd&quot;: {
+    &quot;system&quot;: &quot;You are a precise Python coding assistant. You must output ONLY a Python function implementation matching the provided signature. Do not include tests or explanations.&quot;,
+    &quot;user&quot;: &quot;Problem: Greatest Common Divisor\n\nDescription: Compute the greatest common divisor of two integers using the Euclidean algorithm.\n\nSignature: def gcd(a: int, b: int) -&gt; int:\n\nConstraints: Write clean, efficient, and correct code. Handle edge cases. Output only code.&quot;
+  },
+  &quot;flatten_list&quot;: {
+    &quot;system&quot;: &quot;You are a precise Python coding assistant. You must output ONLY a Python function implementation matching the provided signature. Do not include tests or explanations.&quot;,
+    &quot;user&quot;: &quot;Problem: Flatten Nested List (one level)\n\nDescription: Flatten a list that may contain nested lists (one level deep) into a single list of elements.\n\nSignature: def flatten_list(lst: list) -&gt; list:\n\nConstraints: Write clean, efficient, and correct code. Handle edge cases. Output only code.&quot;
+  },
+  &quot;unique_paths&quot;: {
+    &quot;system&quot;: &quot;You are a precise Python coding assistant. You must output ONLY a Python function implementation matching the provided signature. Do not include tests or explanations.&quot;,
+    &quot;user&quot;: &quot;Problem: Unique Paths in Grid\n\nDescription: Given m and n, return the number of unique paths from top-left to bottom-right of an m x n grid, moving only right or down.\n\nSignature: def unique_paths(m: int, n: int) -&gt; int:\n\nConstraints: Write clean, efficient, and correct code. Handle edge cases. Output only code.&quot;
+  }
+}
+</code></pre>
+<h3>Debugging Prompts</h3>
+<pre><code class="language-json">{
+  &quot;two_sum&quot;: {
+    &quot;before&quot;: &quot;cot + baseline spec&quot;,
+    &quot;after&quot;: &quot;Focus: return indices (i&lt;j), lexicographically first, dictionary-based O(n) solution.&quot;
+  },
+  &quot;factorial&quot;: {
+    &quot;before&quot;: &quot;generic&quot;,
+    &quot;after&quot;: &quot;Must raise ValueError for n&lt;0, iterative preferred.&quot;
+  },
+  &quot;unique_paths&quot;: {
+    &quot;before&quot;: &quot;generic&quot;,
+    &quot;after&quot;: &quot;Validate m,n&gt;0 and use combinatorics comb(m+n-2,m-1).&quot;
+  }
+}
+</code></pre>
+<h2>Limitations and Future Work</h2>
+<ul>
+<li>ChatGPT-5 responses are simulated (no live API); results reflect predefined candidates.</li>
+<li>k=3 is modest; larger k may change pass@k.</li>
+<li>Test harness executes code strings; while isolated, it cannot neutralize all unsafe code in general.</li>
+<li>Non-determinism in LLM sampling (Gemini) can lead to run-to-run variance.</li>
+</ul>
+</body></html>
